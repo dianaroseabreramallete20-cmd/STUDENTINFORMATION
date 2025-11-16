@@ -1,0 +1,137 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7fc;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  background: #fff;
+  padding: 25px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 420px;
+  margin-bottom: 30px;
+}
+
+.logo-container {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.logo-container img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+.school-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #057731;
+  margin-bottom: 10px;
+}
+
+h2 {
+  text-align: center;
+  color: #155523;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #0f0404;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus, textarea:focus {
+  border-color: #118f54;
+  outline: none;
+}
+
+.gender-options {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+button {
+  width: 100%;
+  background-color: #097e09;
+  color: rgb(209, 207, 207);
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #258d4d;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.success {
+  color: rgb(28, 119, 28);
+  font-size: 15px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+table {
+  width: 85%;
+  border-collapse: collapse;
+  background: rgb(214, 211, 211);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #160202;
+  text-align: center;
+  padding: 10px;
+}
+
+th {
+  background-color: #007bff;
+  color: rgb(2, 1, 1);
+}
+
+tr:nth-child(even) {
+  background-color: #c4bebe;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #a01624;
+}

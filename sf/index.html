@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Information Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="logo-container">
+      <img src="https://scontent.fmnl4-4.fna.fbcdn.net/v/t39.30808-6/366165555_109528598905526_3016794916943036402_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHA4uK378hSWqqGqC-oTtwq1-EP3SdhPkLX4Q_dJ2E-QpVC2L6PYyJAlHT0yD48B6AzI4CFc27lukNIXrhTK0jC&_nc_ohc=3iJtJt2ABxoQ7kNvwHU8yjo&_nc_oc=AdkwVawqKBCmjyaBDEG9KPLs4A8Q83WYWawgBfmLPicfw70w2Qy6xAdvH9qlaqMoEHCf0idqrGc25umby0AiImyc&_nc_zt=23&_nc_ht=scontent.fmnl4-4.fna&_nc_gid=mGaKZ-KFlKFY2-S6RFkBhQ&oh=00_AfgCQq0aQePyExbF5bU2AYKzs0rhAUY5PfsBeWVB832TCw&oe=691F3626" alt="School Logo">
+      <div class="school-name">COLEGIO DE MONTALBAN</div>
+    </div>
+
+    <h2>Student Information Form</h2>
+    <form id="studentForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter full name">
+      <div class="error" id="nameError"></div>
+
+      <label>Gender:</label>
+      <div class="gender-options">
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+      </div>
+      <div class="error" id="genderError"></div>
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" placeholder="Enter age" min="1" max="120">
+      <div class="error" id="ageError"></div>
+
+      <label for="birthday">Birthday:</label>
+      <input type="date" id="birthday">
+      <div class="error" id="birthdayError"></div>
+
+      <label for="address">Address:</label>
+      <textarea id="address" rows="3" placeholder="Enter address"></textarea>
+      <div class="error" id="addressError"></div>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter email">
+      <div class="error" id="emailError"></div>
+
+      <label for="contact">Contact Number:</label>
+      <input type="text" id="contact" placeholder="11-digit number">
+      <div class="error" id="contactError"></div>
+
+      <label for="course">Course:</label>
+      <select id="course">
+        <option value="">Select course</option>
+        <option value="BSIT">Bachelor of Science in Information Technology</option>
+        <option value="BSCpE">Bachelor of Science in Computer Engineering</option>
+        <option value="BSEd">Bachelor of Secondary Education</option>
+        <option value="BSHM">Bachelor of Science in Hospitality Management</option>
+      </select>
+      <div class="error" id="courseError"></div>
+
+      <button type="button" onclick="validateForm()">Submit</button>
+      <div class="success" id="successMsg"></div>
+    </form>
+  </div>
+
+  <table id="studentTable" style="display: none;">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Full Name</th>
+        <th>Gender</th>
+        <th>Age</th>
+        <th>Birthday</th>
+        <th>Address</th>
+        <th>Email</th>
+        <th>Contact</th>
+        <th>Course</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
